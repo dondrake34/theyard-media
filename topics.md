@@ -5,10 +5,10 @@ Every fact still gets two sources at production time. These are leads, not verif
 
 ## Founders and origin stories
 - [x] **L** Mary McLeod Bethune: $1.50 and five girls (Bethune-Cookman) — ep01
-- [ ] **L** Cheyney University: America's first HBCU (1837) and the Quaker who funded it
-- [ ] **L** Booker T. Washington and the brick-making students who built Tuskegee
+- [x] **L** Cheyney University: America's first HBCU (1837) and the Quaker who funded it — ep08 (Short)
+- [x] **L** Booker T. Washington and the brick-making students who built Tuskegee — ep10
 - [ ] **L** Howard University: founded right after the Civil War
-- [ ] Spelman's first classes in a church basement
+- [x] Spelman's first classes in a church basement — ep11
 - [ ] Morehouse's beginnings in Augusta
 - [x] Fisk University's Jubilee Singers: singing to save their school — ep04
 - [ ] **L** Hampton Institute and the Emancipation Oak
@@ -16,21 +16,21 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [ ] Wilberforce University and the AME Church
 
 ## Civil rights and history-making alumni
-- [ ] **L** The Greensboro Four: NC A&T students at the Woolworth's counter (1960)
-- [ ] Thurgood Marshall: Lincoln and Howard Law
+- [x] **L** The Greensboro Four: NC A&T students at the Woolworth's counter (1960) — ep06
+- [x] Thurgood Marshall: Lincoln and Howard Law — ep09
 - [x] Martin Luther King Jr. at Morehouse at 15 — ep02
 - [ ] Toni Morrison at Howard
 - [ ] Oprah Winfrey at Tennessee State
-- [ ] Katherine Johnson at West Virginia State (NASA "Hidden Figures")
+- [x] Katherine Johnson at West Virginia State (NASA "Hidden Figures") — ep07
 - [ ] The Tuskegee Airmen trained at Tuskegee Institute
-- [ ] Ella Baker and Shaw University: founding of SNCC (1960)
-- [ ] The Orangeburg Massacre at South Carolina State (1968)
+- [x] Ella Baker and Shaw University: founding of SNCC (1960) — ep13
+- [x] The Orangeburg Massacre at South Carolina State (1968) — ep15
 - [ ] Jackson State shooting (1970)
 
 ## Culture and traditions
 - [ ] **L** Why HBCU homecoming is the biggest party in America
-- [ ] HBCU marching bands: the battle of the bands is a sport
-- [ ] "The Yard": what it means and why it matters
+- [x] HBCU marching bands: the battle of the bands is a sport — ep12 (told through William P. Foster and the FAMU Marching 100)
+- [x] "The Yard": what it means and why it matters — ep05
 - [ ] The Divine Nine: what Black Greek-letter organizations stand for
 - [ ] Step shows: history of stepping
 - [ ] The Bayou Classic (Grambling vs Southern)
@@ -48,7 +48,7 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [ ] HBCU women who changed science
 - [ ] Famous HBCU commencement speakers
 - [ ] HBCUs founded by formerly enslaved people
-- [ ] Alcorn State: the first Black land-grant college (1871), two decades before the 1890 Act (verify)
+- [x] Alcorn State: the first Black land-grant college (1871), two decades before the 1890 Act — ep14
 - [ ] Central State (Ohio): the newest 1890 land-grant (designated 2014; verify)
 - [ ] **L** The 1890 universities and extension: Black county agents who brought farming science to rural families (e.g. Tuskegee's Movable School; verify)
 
@@ -59,10 +59,54 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [ ] Jubilee Hall: "the South's first permanent structure built for the education of Black students" (Fisk) — wording varies, verify
 - [ ] Fisk Jubilee Singers' 2021 Grammy (Best Roots Gospel Album; verify) — modern follow-up to ep04
 
-## Next week's order (set 2026-11-01 weekly review)
+## Next week's order (set 2026-11-22 weekly review)
+Posting days only: Tue 11/24 (IG): civil rights — Ella Baker and Shaw University, the founding of SNCC (1960) ·
+Thu 11/26 (IG): civil rights — the Orangeburg Massacre at South Carolina State (1968; careful, sourced, factual) ·
+Fri 11/27 (TikTok): founder struggle — Hampton Institute and the Emancipation Oak ·
+Sat 11/28 (IG): culture, timely — the Bayou Classic (Grambling vs Southern; verify it is played that weekend) ·
+Mon 11/30 (IG): founder story — Howard University founded right after the Civil War.
+Why: founder-struggle stories are TikTok's top 3 (Fisk, Bethune, Spelman); dramatic single moments win on Instagram (Greensboro).
+
+## Earlier order (set 2026-11-15 weekly review)
+Production days (posting days only): Mon 11/16 (IG): civil rights — Ella Baker and Shaw University, the founding of SNCC (1960) ·
+Wed 11/18 (IG): founder struggle — Spelman's first classes in a church basement · Fri 11/20 (IG + TikTok): civil rights —
+the Orangeburg Massacre at South Carolina State (1968; handle with care, sourced and factual) · Sun 11/22 (IG): culture — HBCU marching bands.
+Why: Greensboro Four Reel got ~8x the views of any other; protest moments and founder struggles beat biographies and explainers.
+
+## Earlier order (set 2026-11-01 weekly review)
 Mon: culture (e.g. "The Yard": what it means) · Tue: civil rights (Greensboro Four short version, or Ella Baker/SNCC) ·
 Wed: firsts (Alcorn State, first Black land-grant) · Thu: alumni (Katherine Johnson) · Fri: culture (marching bands) ·
 Sat long: Cheyney University (first HBCU) — real founder arc.
 
+- [ ] Dorothy Vaughan: led Langley's West Area Computing unit (Katherine Johnson's supervisor; verify her HBCU, Wilberforce)
+- [ ] W. W. Schieffelin Claytor: third Black American math Ph.D., taught at West Virginia State and Howard (verify)
+
+- [ ] Fanny Jackson Coppin's own story: Oberlin, the ICY's teacher training, missionary work in South Africa (verify dates; Coppin State, Britannica)
+- [ ] Octavius Catto: Institute for Colored Youth teacher and civil rights figure in Philadelphia (verify)
+- [ ] Lincoln University (PA) vs. Cheyney: "oldest" vs. "first degree-granting" HBCU explainer
+
+- [ ] Lewis Adams: the formerly enslaved tradesman who helped bring Tuskegee to life (verify trades; Wikipedia, NPS tuin)
+- [ ] Robert R. Taylor: first accredited Black architect (MIT), designed Tuskegee buildings students built (verify; NPS "One Brick at a Time")
+- [ ] Olivia Davidson: Tuskegee co-founder/fundraiser (verify; NPS, Encyclopedia of Alabama)
+
+- [ ] Rev. Frank Quarles and Friendship Baptist Church: the Atlanta church that housed Spelman and Morehouse's early classes (verify)
+- [ ] Spelman's first graduates (1901): Jane Anna Granderson and Claudia White (verify)
+
+- [ ] Hiram Revels's own story: AME minister, Civil War chaplain, Senate speech for integrated schools (verify; Senate.gov, NPS)
+- [ ] Medgar Evers at Alcorn: football, the Army in WWII, and his path to the NAACP (verify grad year: 1950 vs 1952)
+- [ ] Oakland Memorial Chapel: the 1830s chapel still standing at Alcorn (verify; NPS National Register)
+
 ## Ideas from comments
 (Add requests and questions from viewers here, with the date seen.)
+- [ ] Charles Hamilton Houston: the Howard Law dean who trained a generation of civil rights lawyers (verify; BlackPast, Britannica)
+- [ ] Donald Gaines Murray: the Amherst grad who integrated Maryland's law school in 1935-36 (verify; Maryland State Archives)
+
+- [ ] Tuskegee's band: often called the oldest continually active HBCU band (1890s; sources differ on 1890 vs 1895, verify)
+- [ ] FAMU Marching 100 at the Louvre for Louis Vuitton (Paris, 2022), led by Shelby Chipman, who marched in Paris in 1989 (verify)
+- [ ] Southern University's "Human Jukebox" and the Bayou Classic Battle of the Bands (verify)
+- [ ] Diane Nash and the Nashville students who finished the 1961 Freedom Rides (Fisk; verify)
+- [ ] Shaw University: founded 1865 in Raleigh, one of the South's oldest HBCUs (verify)
+- [ ] Fannie Lou Hamer, SNCC and Freedom Summer 1964 (verify HBCU tie before using)
+- [ ] Cleveland Sellers: SNCC organizer wounded at Orangeburg, jailed, pardoned 1993, later president of Voorhees (verify)
+- [ ] Claflin University: Orangeburg's other HBCU, founded 1869 (verify)
+- [ ] Jackson State 1970: Phillip Gibbs and James Earl Green, eleven days after Kent State (verify)
