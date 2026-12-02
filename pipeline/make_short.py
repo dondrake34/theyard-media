@@ -47,10 +47,19 @@ def captions():
             cur.append(k)
             nxt = toks[k + 1] if k + 1 < len(toks) else ""
             letter = re.fullmatch(r"[A-Z]\.", t) is not None
-            if t[-1] in ".?!" and not (letter and re.fullmatch(r"[A-Z]\.", nxt or "x")) and not (t == "D." and nxt):
+            if t[-1] in ".?!" and not (letter and re.fullmatch(r"[A-Z]\.('s)?[,;:]?", nxt or "x")) and not (t == "D." and nxt):
                 sents.append(cur); cur = []
         if cur:
             sents.append(cur)
+
+        nocut = set()  # token indices that must not start a new caption (inside a multi-word display phrase)
+        for x, _ in DISPLAY:
+            xt = x.split()
+            if len(xt) < 2:
+                continue
+            for k in range(len(toks) - len(xt) + 1):
+                if " ".join(toks[k:k + len(xt)]).startswith(x):
+                    nocut.update(range(k + 1, k + len(xt)))
 
         def split(g):
             s = " ".join(toks[j] for j in g)
@@ -58,6 +67,10 @@ def captions():
                 return [g]
             best, bs = 2, 1e9
             for c in range(2, len(g) - 1):
+                if re.fullmatch(r"[A-Z]\.", toks[g[c - 1]]) and re.fullmatch(r"[A-Z]\.('s)?[,;:]?", toks[g[c]]):
+                    continue  # never split an acronym like "H. B. C. U.," across two captions
+                if g[c] in nocut:
+                    continue  # never split a display swap like "nineteen fifteen," across two captions
                 l, r = " ".join(toks[j] for j in g[:c]), " ".join(toks[j] for j in g[c:])
                 sc = abs(len(l) - len(r)) - (12 if l.endswith(",") else 0)
                 if sc < bs:
