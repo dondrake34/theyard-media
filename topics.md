@@ -11,7 +11,7 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [x] Spelman's first classes in a church basement — ep11
 - [ ] Morehouse's beginnings in Augusta
 - [x] Fisk University's Jubilee Singers: singing to save their school — ep04
-- [ ] **L** Hampton Institute and the Emancipation Oak
+- [x] **L** Hampton Institute and the Emancipation Oak — ep16 (told through Mary Peake)
 - [ ] Lincoln University (PA): the first degree-granting HBCU
 - [ ] Wilberforce University and the AME Church
 
@@ -110,3 +110,6 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [ ] Cleveland Sellers: SNCC organizer wounded at Orangeburg, jailed, pardoned 1993, later president of Voorhees (verify)
 - [ ] Claflin University: Orangeburg's other HBCU, founded 1869 (verify)
 - [ ] Jackson State 1970: Phillip Gibbs and James Earl Green, eleven days after Kent State (verify)
+
+- [ ] Fort Monroe's "contraband" decision (May 1861): Frank Baker, James Townsend and Shepard Mallory (verify dates; NPS fomr)
+- [ ] Hampton's Native American students program (1878-1923; verify, handle carefully)
