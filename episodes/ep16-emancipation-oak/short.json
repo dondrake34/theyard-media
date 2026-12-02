@@ -1,0 +1,15 @@
+{
+  "header": ["THE EMANCIPATION OAK", "HAMPTON"],
+  "paras": "all",
+  "end_card": ["Follow for daily HBCU history", "THE YARD", "Who's next?"],
+  "display": [
+    ["H. B. C. U.", "HBCU"],
+    ["eighteen sixty-one,", "1861,"],
+    ["eighteen sixty-two.", "1862."],
+    ["eighteen sixty-three,", "1863,"],
+    ["eighteen sixty-eight,", "1868,"],
+    ["eighteen seventy-five.", "1875."],
+    ["nearly a thousand", "nearly 1,000"]
+  ],
+  "cover": "cover_short.png"
+}
