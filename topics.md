@@ -7,7 +7,7 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [x] **L** Mary McLeod Bethune: $1.50 and five girls (Bethune-Cookman) — ep01
 - [x] **L** Cheyney University: America's first HBCU (1837) and the Quaker who funded it — ep08 (Short)
 - [x] **L** Booker T. Washington and the brick-making students who built Tuskegee — ep10
-- [ ] **L** Howard University: founded right after the Civil War
+- [x] **L** Howard University: founded right after the Civil War — ep17
 - [x] Spelman's first classes in a church basement — ep11
 - [ ] Morehouse's beginnings in Augusta
 - [x] Fisk University's Jubilee Singers: singing to save their school — ep04
@@ -113,3 +113,7 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 
 - [ ] Fort Monroe's "contraband" decision (May 1861): Frank Baker, James Townsend and Shepard Mallory (verify dates; NPS fomr)
 - [ ] Hampton's Native American students program (1878-1923; verify, handle carefully)
+
+- [ ] Mordecai Wyatt Johnson: Howard's first Black president (1926-1960), 34 years (verify; Howard, King Institute)
+- [ ] O. O. Howard's later career: the Nez Perce War and Indian removal (Smithsonian piece; handle carefully, verify)
+- [ ] Howard's first students (May 1867) and the first graduating class (1870, Normal Department, all women; verify)
