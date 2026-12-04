@@ -1,0 +1,15 @@
+{
+  "header": ["MOREHOUSE COLLEGE", "HOW IT BEGAN"],
+  "paras": "all",
+  "end_card": ["Follow for daily HBCU history", "THE YARD", "Who's next?"],
+  "display": [
+    ["H. B. C. U.", "HBCU"],
+    ["eighteen sixty-seven,", "1867,"],
+    ["eighteen seventy-one,", "1871,"],
+    ["eighteen seventy-nine,", "1879,"],
+    ["nineteen oh six,", "1906,"],
+    ["nineteen thirteen,", "1913,"],
+    ["nineteen forty-eight.", "1948."]
+  ],
+  "cover": "cover_short.png"
+}
