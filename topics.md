@@ -9,7 +9,7 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [x] **L** Booker T. Washington and the brick-making students who built Tuskegee — ep10
 - [x] **L** Howard University: founded right after the Civil War — ep17
 - [x] Spelman's first classes in a church basement — ep11
-- [ ] Morehouse's beginnings in Augusta
+- [x] Morehouse's beginnings in Augusta — ep18
 - [x] Fisk University's Jubilee Singers: singing to save their school — ep04
 - [x] **L** Hampton Institute and the Emancipation Oak — ep16 (told through Mary Peake)
 - [ ] Lincoln University (PA): the first degree-granting HBCU
@@ -95,6 +95,10 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [ ] Hiram Revels's own story: AME minister, Civil War chaplain, Senate speech for integrated schools (verify; Senate.gov, NPS)
 - [ ] Medgar Evers at Alcorn: football, the Army in WWII, and his path to the NAACP (verify grad year: 1950 vs 1952)
 - [ ] Oakland Memorial Chapel: the 1830s chapel still standing at Alcorn (verify; NPS National Register)
+
+- [ ] Springfield Baptist Church (Augusta): one of the oldest independent Black congregations; its history beyond Morehouse (verify; NPS, Georgia Historical Society)
+- [ ] John Hope: Morehouse's first Black president, later Atlanta University president (verify dates; Britannica, New Georgia Encyclopedia)
+- [ ] William Jefferson White: Augusta founder, journalist (Georgia Baptist), also helped start Spelman (verify)
 
 ## Ideas from comments
 (Add requests and questions from viewers here, with the date seen.)
