@@ -22,7 +22,7 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [ ] Toni Morrison at Howard
 - [ ] Oprah Winfrey at Tennessee State
 - [x] Katherine Johnson at West Virginia State (NASA "Hidden Figures") — ep07
-- [ ] The Tuskegee Airmen trained at Tuskegee Institute
+- [x] The Tuskegee Airmen trained at Tuskegee Institute — ep19
 - [x] Ella Baker and Shaw University: founding of SNCC (1960) — ep13
 - [x] The Orangeburg Massacre at South Carolina State (1968) — ep15
 - [ ] Jackson State shooting (1970)
@@ -99,6 +99,10 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [ ] Springfield Baptist Church (Augusta): one of the oldest independent Black congregations; its history beyond Morehouse (verify; NPS, Georgia Historical Society)
 - [ ] John Hope: Morehouse's first Black president, later Atlanta University president (verify dates; Britannica, New Georgia Encyclopedia)
 - [ ] William Jefferson White: Augusta founder, journalist (Georgia Baptist), also helped start Spelman (verify)
+
+- [ ] Benjamin O. Davis Sr.: first Black general in the U.S. Army (1940), father of the Tuskegee commander (verify)
+- [ ] Executive Order 9981 (1948): how the military desegregated, and the Tuskegee Airmen's part (careful, multi-cause)
+- [ ] Moton Field today: the Tuskegee Airmen National Historic Site (NPS, est. 1998)
 
 ## Ideas from comments
 (Add requests and questions from viewers here, with the date seen.)
