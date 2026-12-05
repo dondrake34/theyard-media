@@ -1,0 +1,17 @@
+{
+  "header": ["TUSKEGEE AIRMEN", "HOW IT BEGAN"],
+  "paras": "all",
+  "end_card": ["Follow for daily HBCU history", "THE YARD", "Who's next?"],
+  "display": [
+    ["H. B. C. U.", "HBCU"],
+    ["nineteen forty-one,", "1941,"],
+    ["nineteen forty-two,", "1942,"],
+    ["nineteen forty-three,", "1943,"],
+    ["nineteen forty-eight,", "1948,"],
+    ["nineteen fifty-four,", "1954,"],
+    ["two thousand seven,", "2007,"],
+    ["ninety-ninth", "99th"],
+    ["three thirty-second", "332nd"]
+  ],
+  "cover": "cover_short.png"
+}
