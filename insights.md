@@ -2,6 +2,19 @@
 
 Updated every Sunday from analytics. Newest first. Include numbers.
 
+## Week 6 review (2026-12-06; covers Nov 22 to Dec 6, the Nov 29 review was skipped because that run was blocked)
+- Instagram: ep18 Morehouse in Augusta is the best Reel ever: 2,170 views, 1,811 reach, 27.1 s avg watch, 51.8% skip, 63 shares,
+  34 saves in ~42 h. ep12 Marching 100 kept growing to 1,352 (24.0 s avg watch, 64 shares). Greensboro (1,260) is the other breakout.
+  Grim civil-rights stories stayed flat: Ella Baker/SNCC 148 (8.7 s avg watch), Orangeburg 146 (9.0 s), Emancipation Oak 133 (12.9 s).
+  30-day IG: 5,978 views, 4,664 reach, 128 shares, 64 saves. Followers 26 (first time the connector showed it).
+- TikTok: ep11 Spelman 5,924 views, 1,256 likes, 148 shares, 38 comments, still about 6x any other video. ep18 Morehouse 619 in ~1.7 days
+  (TikTok posts Fridays only). Followers 49 -> 73. Views on >1-min videos in 30 days: 10,087 (10% of the Creator Rewards 100k).
+- X: 0 followers. ep14 Alcorn is the only post with engagement (173 impressions, 10 likes, 6 reposts); everything else 1-23 impressions.
+- Signal: on both platforms the winners name a famous school and open on a surprising origin ("Morehouse didn't start in Atlanta",
+  "Spelman began in a church basement") or a "kept out" twist (Foster and the band). Long watch time (24-27 s) comes with them.
+  Next week leans on school-brand origin twists for Instagram and TikTok; ep20 (Diane Nash) tests a hopeful civil-rights story
+  (she won) against the flat tragedies.
+
 ## Week 4 review (2026-11-22)
 - Only 2 posts this week (ep11 Spelman on Instagram + TikTok, Nov 20). The Nov 16 and Nov 18 Instagram slots were lost to the ElevenLabs outage.
 - TikTok: ep11 Spelman is the fastest starter yet: 1,057 views in ~1.7 days (Thurgood Marshall had 583 at the same age), 138 likes,

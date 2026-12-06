@@ -27,13 +27,13 @@ Updated 2026-12-06 by the daily run. Source: FavStash analytics snapshots (`metr
 
 | Requirement | Now | Target | Progress |
 |---|---|---|---|
-| followers | unknown | 500 | unknown |
+| followers | 26 | 500 | 5.2% |
 
 ## Instagram Subscriptions — 10,000 followers
 
 | Requirement | Now | Target | Progress |
 |---|---|---|---|
-| followers | unknown | 10,000 | unknown |
+| followers | 26 | 10,000 | 0.3% |
 
 ## Alerts sent
 

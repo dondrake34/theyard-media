@@ -59,7 +59,18 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [ ] Jubilee Hall: "the South's first permanent structure built for the education of Black students" (Fisk) — wording varies, verify
 - [ ] Fisk Jubilee Singers' 2021 Grammy (Best Roots Gospel Album; verify) — modern follow-up to ep04
 
-## Next week's order (set 2026-11-22 weekly review)
+## Next week's order (set 2026-12-06 weekly review)
+Due slots: X daily; Instagram Tue 12/8, Thu 12/10, Sat 12/12; TikTok Fri 12/11.
+Tue 12/8 (X + IG): surprising origin — Lincoln University (PA): the first degree-granting HBCU, and why Cheyney is "oldest" ·
+Thu 12/10 (X + IG): school-brand surprise — Rev. Frank Quarles and Friendship Baptist Church, the basement that housed both Spelman and Morehouse ·
+Fri 12/11 (X + TikTok): founder struggle — Wilberforce University and the AME Church (Daniel Payne buys the school, 1863; verify) ·
+Sat 12/12 (X + IG): band/culture follow-up to the Marching 100 hit — FAMU's Marching 100 in Paris (2022) or Southern's Human Jukebox (verify) ·
+X-only days (Mon 12/7, Wed 12/9, Sun 12/13): biographies — Charles Hamilton Houston, Mordecai Wyatt Johnson, John Lewis in Nashville.
+Why: Instagram's three breakouts are a famous-school origin twist (Morehouse in Augusta, 2,170), a "kept out" band story (Marching 100, 1,352)
+and one protest moment (Greensboro, 1,260); grim civil-rights stories (Ella Baker 148, Orangeburg 146) stayed flat. TikTok: Spelman's
+church-basement founding (5,924) is still 6x anything else.
+
+## Earlier order (set 2026-11-22 weekly review)
 Posting days only: Tue 11/24 (IG): civil rights — Ella Baker and Shaw University, the founding of SNCC (1960) ·
 Thu 11/26 (IG): civil rights — the Orangeburg Massacre at South Carolina State (1968; careful, sourced, factual) ·
 Fri 11/27 (TikTok): founder struggle — Hampton Institute and the Emancipation Oak ·
@@ -104,6 +115,11 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [ ] Executive Order 9981 (1948): how the military desegregated, and the Tuskegee Airmen's part (careful, multi-cause)
 - [ ] Moton Field today: the Tuskegee Airmen National Historic Site (NPS, est. 1998)
 
+- [ ] John Lewis in Nashville: American Baptist Theological Seminary and Fisk, sit-ins and the 1961 Freedom Rides (verify)
+- [ ] James Lawson's nonviolence workshops in Nashville (1959; verify)
+- [ ] Z. Alexander Looby: the Nashville attorney whose home was bombed on April 19, 1960 (verify)
+- [ ] Jim Zwerg: Fisk exchange student beaten in Montgomery, May 20, 1961 (verify)
+
 ## Ideas from comments
 (Add requests and questions from viewers here, with the date seen.)
 - [ ] Charles Hamilton Houston: the Howard Law dean who trained a generation of civil rights lawyers (verify; BlackPast, Britannica)
@@ -112,7 +128,7 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [ ] Tuskegee's band: often called the oldest continually active HBCU band (1890s; sources differ on 1890 vs 1895, verify)
 - [ ] FAMU Marching 100 at the Louvre for Louis Vuitton (Paris, 2022), led by Shelby Chipman, who marched in Paris in 1989 (verify)
 - [ ] Southern University's "Human Jukebox" and the Bayou Classic Battle of the Bands (verify)
-- [ ] Diane Nash and the Nashville students who finished the 1961 Freedom Rides (Fisk; verify)
+- [x] Diane Nash and the Nashville students who finished the 1961 Freedom Rides (Fisk) — ep20
 - [ ] Shaw University: founded 1865 in Raleigh, one of the South's oldest HBCUs (verify)
 - [ ] Fannie Lou Hamer, SNCC and Freedom Summer 1964 (verify HBCU tie before using)
 - [ ] Cleveland Sellers: SNCC organizer wounded at Orangeburg, jailed, pardoned 1993, later president of Voorhees (verify)
