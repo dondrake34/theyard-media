@@ -1,0 +1,14 @@
+{
+  "header": ["CHARLES HOUSTON", "HOWARD LAW"],
+  "paras": "all",
+  "end_card": ["Follow for daily HBCU history", "THE YARD", "Who's next?"],
+  "display": [
+    ["H. B. C. U.", "HBCU"],
+    ["nineteen twenty-nine,", "1929,"],
+    ["nineteen thirty-one,", "1931,"],
+    ["nineteen thirty-eight,", "1938,"],
+    ["nineteen fifty,", "1950,"],
+    ["fifty-four.", "54."]
+  ],
+  "cover": "cover_short.png"
+}
