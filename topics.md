@@ -52,6 +52,9 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [ ] Central State (Ohio): the newest 1890 land-grant (designated 2014; verify)
 - [ ] **L** The 1890 universities and extension: Black county agents who brought farming science to rural families (e.g. Tuskegee's Movable School; verify)
 
+- [x] Charles Hamilton Houston: Howard Law dean, NAACP strategy, Gaines 1938 — ep21
+- [ ] Lloyd Gaines: won at the Supreme Court in 1938, then vanished in 1939 (verify; Missouri sources)
+- [ ] Howard Law's 1930s 'brain trust': William Hastie, Leon Ransom, Spottswood Robinson (verify)
 - [ ] Benjamin Mays: the Morehouse president who mentored a generation (sources: King Institute, Morehouse, Bates)
 - [ ] Morehouse's Maroon Tiger and King's essay "The Purpose of Education" (verify year)
 
@@ -65,7 +68,7 @@ Tue 12/8 (X + IG): surprising origin — Lincoln University (PA): the first degr
 Thu 12/10 (X + IG): school-brand surprise — Rev. Frank Quarles and Friendship Baptist Church, the basement that housed both Spelman and Morehouse ·
 Fri 12/11 (X + TikTok): founder struggle — Wilberforce University and the AME Church (Daniel Payne buys the school, 1863; verify) ·
 Sat 12/12 (X + IG): band/culture follow-up to the Marching 100 hit — FAMU's Marching 100 in Paris (2022) or Southern's Human Jukebox (verify) ·
-X-only days (Mon 12/7, Wed 12/9, Sun 12/13): biographies — Charles Hamilton Houston, Mordecai Wyatt Johnson, John Lewis in Nashville.
+X-only days (Mon 12/7, Wed 12/9, Sun 12/13): biographies — Charles Hamilton Houston (done, ep21), Mordecai Wyatt Johnson, John Lewis in Nashville.
 Why: Instagram's three breakouts are a famous-school origin twist (Morehouse in Augusta, 2,170), a "kept out" band story (Marching 100, 1,352)
 and one protest moment (Greensboro, 1,260); grim civil-rights stories (Ella Baker 148, Orangeburg 146) stayed flat. TikTok: Spelman's
 church-basement founding (5,924) is still 6x anything else.
