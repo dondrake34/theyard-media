@@ -1,0 +1,16 @@
+{
+  "header": ["LINCOLN UNIVERSITY", "PA · 1854"],
+  "paras": "all",
+  "end_card": ["Follow for daily HBCU history", "THE YARD", "Who's next?"],
+  "display": [
+    ["H. B. C. U.", "HBCU"],
+    ["eighteen fifty-four,", "1854,"],
+    ["eighteen fifty-seven,", "1857,"],
+    ["eighteen thirty-seven,", "1837,"],
+    ["eighteen sixty-six,", "1866,"],
+    ["nineteen twenty-nine.", "1929."],
+    ["nineteen thirty.", "1930."],
+    ["nineteen thirty-nine.", "1939."]
+  ],
+  "cover": "cover_short.png"
+}
