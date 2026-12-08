@@ -12,7 +12,7 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [x] Morehouse's beginnings in Augusta — ep18
 - [x] Fisk University's Jubilee Singers: singing to save their school — ep04
 - [x] **L** Hampton Institute and the Emancipation Oak — ep16 (told through Mary Peake)
-- [ ] Lincoln University (PA): the first degree-granting HBCU
+- [x] Lincoln University (PA): the first degree-granting HBCU — ep22
 - [ ] Wilberforce University and the AME Church
 
 ## Civil rights and history-making alumni
@@ -97,7 +97,7 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 
 - [ ] Fanny Jackson Coppin's own story: Oberlin, the ICY's teacher training, missionary work in South Africa (verify dates; Coppin State, Britannica)
 - [ ] Octavius Catto: Institute for Colored Youth teacher and civil rights figure in Philadelphia (verify)
-- [ ] Lincoln University (PA) vs. Cheyney: "oldest" vs. "first degree-granting" HBCU explainer
+- [x] Lincoln University (PA) vs. Cheyney: "oldest" vs. "first degree-granting" HBCU explainer — covered in ep22
 
 - [ ] Lewis Adams: the formerly enslaved tradesman who helped bring Tuskegee to life (verify trades; Wikipedia, NPS tuin)
 - [ ] Robert R. Taylor: first accredited Black architect (MIT), designed Tuskegee buildings students built (verify; NPS "One Brick at a Time")
@@ -144,3 +144,7 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [ ] Mordecai Wyatt Johnson: Howard's first Black president (1926-1960), 34 years (verify; Howard, King Institute)
 - [ ] O. O. Howard's later career: the Nez Perce War and Indian removal (Smithsonian piece; handle carefully, verify)
 - [ ] Howard's first students (May 1867) and the first graduating class (1870, Normal Department, all women; verify)
+
+- [ ] James Ralston Amos and Thomas Amos: Lincoln's first students who sailed to Liberia as missionaries in 1859 (verify; Inquirer, EBSCO)
+- [ ] Langston Hughes at Lincoln (PA), class of 1929, and the Langston Hughes Memorial Library (verify)
+- [ ] Nnamdi Azikiwe and Kwame Nkrumah: two African independence leaders from one Pennsylvania HBCU (verify)
