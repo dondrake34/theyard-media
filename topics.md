@@ -55,7 +55,10 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [x] Charles Hamilton Houston: Howard Law dean, NAACP strategy, Gaines 1938 — ep21
 - [ ] Lloyd Gaines: won at the Supreme Court in 1938, then vanished in 1939 (verify; Missouri sources)
 - [ ] Howard Law's 1930s 'brain trust': William Hastie, Leon Ransom, Spottswood Robinson (verify)
+- [x] Mordecai Wyatt Johnson: Howard's first Black president (1926-60), 1928 funding act, the Gandhi talk King heard — ep23
 - [ ] Benjamin Mays: the Morehouse president who mentored a generation (sources: King Institute, Morehouse, Bates)
+- [ ] Howard's 1928 charter amendment and the yearly congressional appropriation fight (verify)
+- [ ] Fellowship House, Philadelphia: the interracial center behind the Gandhi lecture (verify date dispute)
 - [ ] Morehouse's Maroon Tiger and King's essay "The Purpose of Education" (verify year)
 
 - [ ] Ella Sheppard: Jubilee Singers pianist, born into slavery (verify; Fisk, Tennessee Encyclopedia)
