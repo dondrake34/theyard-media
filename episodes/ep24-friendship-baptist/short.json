@@ -1,0 +1,13 @@
+{
+  "header": ["FRIENDSHIP BAPTIST", "BOXCAR"],
+  "paras": "all",
+  "end_card": ["Follow for daily HBCU history", "THE YARD", "Who's next?"],
+  "display": [
+    ["H. B. C. U.", "HBCU"],
+    ["eighteen sixty-two,", "1862,"],
+    ["eighteen seventy-nine,", "1879,"],
+    ["a hundred and fifty", "150"],
+    ["twenty fourteen,", "2014,"]
+  ],
+  "cover": "cover_short.png"
+}
