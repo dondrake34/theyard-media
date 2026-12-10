@@ -106,7 +106,10 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [ ] Robert R. Taylor: first accredited Black architect (MIT), designed Tuskegee buildings students built (verify; NPS "One Brick at a Time")
 - [ ] Olivia Davidson: Tuskegee co-founder/fundraiser (verify; NPS, Encyclopedia of Alabama)
 
-- [ ] Rev. Frank Quarles and Friendship Baptist Church: the Atlanta church that housed Spelman and Morehouse's early classes (verify)
+- [x] Rev. Frank Quarles and Friendship Baptist Church: the Atlanta church that housed Spelman and Morehouse's early classes — ep24
+- [ ] Atlanta University's founders: Frederick Ayer, Edmund Asa Ware and the 1865 boxcar classes (verify; AUC archives)
+- [ ] Atlanta churches moved for stadiums: Friendship Baptist and Mount Vernon Baptist (2014) (verify; AJC)
+- [ ] Clark College + Atlanta University merge into Clark Atlanta University (1988) (verify)
 - [ ] Spelman's first graduates (1901): Jane Anna Granderson and Claudia White (verify)
 
 - [ ] Hiram Revels's own story: AME minister, Civil War chaplain, Senate speech for integrated schools (verify; Senate.gov, NPS)
