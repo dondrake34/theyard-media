@@ -13,7 +13,7 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [x] Fisk University's Jubilee Singers: singing to save their school — ep04
 - [x] **L** Hampton Institute and the Emancipation Oak — ep16 (told through Mary Peake)
 - [x] Lincoln University (PA): the first degree-granting HBCU — ep22
-- [ ] Wilberforce University and the AME Church
+- [x] Wilberforce University and the AME Church — ep25
 
 ## Civil rights and history-making alumni
 - [x] **L** The Greensboro Four: NC A&T students at the Woolworth's counter (1960) — ep06
@@ -154,3 +154,8 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [ ] James Ralston Amos and Thomas Amos: Lincoln's first students who sailed to Liberia as missionaries in 1859 (verify; Inquirer, EBSCO)
 - [ ] Langston Hughes at Lincoln (PA), class of 1929, and the Langston Hughes Memorial Library (verify)
 - [ ] Nnamdi Azikiwe and Kwame Nkrumah: two African independence leaders from one Pennsylvania HBCU (verify)
+
+- [ ] Hallie Quinn Brown: Wilberforce alumna, elocution teacher, women's club leader (verify; Wilberforce, NPS)
+- [ ] Central State University's split from Wilberforce (1887 state department, 1947 separation; verify)
+- [ ] Payne Theological Seminary (1894): oldest free-standing Black seminary in the U.S. (verify)
+- [ ] Salmon P. Chase and the rebuilding of Wilberforce after the 1865 fire (verify donor claims)
