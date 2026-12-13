@@ -2,6 +2,19 @@
 
 Updated every Sunday from analytics. Newest first. Include numbers.
 
+## Week 7 review (2026-12-13; covers Dec 6 to Dec 13)
+- Instagram: followers 26 -> 80 in a week (59 on Dec 12). ep18 Morehouse in Augusta keeps growing: 3,064 views, 2,566 reach, 26.1 s avg watch,
+  131 shares, 50 saves. ep22 Lincoln (PA) is the new #2: 2,245 views, 19.4 s avg watch, 173 likes, 91 shares, 11 comments (most comments
+  of any Reel). ep24 Friendship Baptist 751 (25.3 s avg watch, good hold but fewer shares). ep20 Diane Nash 311 (22.0 s, 44% skip).
+  ep25 Wilberforce 154 in its first ~17 h (9.4 s avg watch), a slow start. The manual #RaiseYourHand post (Dec 11) got 128 views with
+  3.0 s avg watch and 81% skip: the animated history format clearly beats it. 30-day IG: 10,558 views, 7,609 reach, 317 shares, 256 saves.
+- TikTok: no post this week (the Fri Dec 11 run never ran). ep11 Spelman 7,282 views (1,519 likes, 180 shares), ep18 Morehouse 992,
+  ep09 Thurgood Marshall 907. Followers flat at 79. Views on >1-min videos in 30 days: 10,478 (10.5% of the Creator Rewards 100k).
+- X: 0 followers after 3 weeks of daily posts; posts get 1-23 impressions. Only ep14 Alcorn ever got engagement (193 impressions,
+  10 likes, 6 reposts). X reach isn't growing from daily posting alone.
+- Signal: on Instagram, origin twists at famous schools win (Morehouse, Lincoln). Less-known schools and grim stories stay under 800.
+  Next week leans on famous schools and famous alumni; Friday's TikTok goes back to Spelman.
+
 ## Week 6 review (2026-12-06; covers Nov 22 to Dec 6, the Nov 29 review was skipped because that run was blocked)
 - Instagram: ep18 Morehouse in Augusta is the best Reel ever: 2,170 views, 1,811 reach, 27.1 s avg watch, 51.8% skip, 63 shares,
   34 saves in ~42 h. ep12 Marching 100 kept growing to 1,352 (24.0 s avg watch, 64 shares). Greensboro (1,260) is the other breakout.

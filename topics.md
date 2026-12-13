@@ -19,7 +19,7 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [x] **L** The Greensboro Four: NC A&T students at the Woolworth's counter (1960) — ep06
 - [x] Thurgood Marshall: Lincoln and Howard Law — ep09
 - [x] Martin Luther King Jr. at Morehouse at 15 — ep02
-- [ ] Toni Morrison at Howard
+- [x] Toni Morrison at Howard — ep26
 - [ ] Oprah Winfrey at Tennessee State
 - [x] Katherine Johnson at West Virginia State (NASA "Hidden Figures") — ep07
 - [x] The Tuskegee Airmen trained at Tuskegee Institute — ep19
@@ -65,7 +65,20 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [ ] Jubilee Hall: "the South's first permanent structure built for the education of Black students" (Fisk) — wording varies, verify
 - [ ] Fisk Jubilee Singers' 2021 Grammy (Best Roots Gospel Album; verify) — modern follow-up to ep04
 
-## Next week's order (set 2026-12-06 weekly review)
+## Next week's order (set 2026-12-13 weekly review)
+Due slots: X daily; Instagram Mon 12/14, Wed 12/16, Fri 12/18, Sun 12/20 (even days after 2026-11-02); TikTok Fri 12/18.
+Mon 12/14 (X + IG): famous-alum origin at a school that already hit on IG — Langston Hughes at Lincoln (PA), class of 1929 (verify) ·
+Tue 12/15 (X): Benjamin Mays, the Morehouse president who mentored a generation (King Institute, Morehouse, Bates) ·
+Wed 12/16 (X + IG): school origin twist — Shaw University, founded 1865 in Raleigh, where SNCC was born (verify) ·
+Thu 12/17 (X): famous alum — Oprah Winfrey at Tennessee State (verify years and what she studied) ·
+Fri 12/18 (X + IG + TikTok): Spelman follow-up for TikTok's best seller — Spelman's first graduates (1901) (verify names) ·
+Sat 12/19 (X): Hallie Quinn Brown, Wilberforce alumna and elocution teacher (verify) ·
+Sun 12/20 (X + IG): band culture — Southern University's Human Jukebox (verify).
+Why: Instagram's three best Reels are all famous-school origin twists (Morehouse 3,064, Lincoln 2,245, Marching 100 1,392);
+TikTok's Spelman founding (7,282) is still 7x anything else, so Friday goes back to Spelman. ep26 (Toni Morrison) tests a
+famous-name hook on X.
+
+## Earlier order (set 2026-12-06 weekly review)
 Due slots: X daily; Instagram Tue 12/8, Thu 12/10, Sat 12/12; TikTok Fri 12/11.
 Tue 12/8 (X + IG): surprising origin — Lincoln University (PA): the first degree-granting HBCU, and why Cheyney is "oldest" ·
 Thu 12/10 (X + IG): school-brand surprise — Rev. Frank Quarles and Friendship Baptist Church, the basement that housed both Spelman and Morehouse ·
