@@ -1,0 +1,24 @@
+{
+  "header": [
+    "SHE CHANGED HER NAME",
+    "AT HOWARD"
+  ],
+  "paras": "all",
+  "end_card": [
+    "Follow for daily HBCU history",
+    "THE YARD",
+    "Who's next?"
+  ],
+  "display": [
+    ["H. B. C. U.", "HBCU"],
+    ["nineteen thirty-one", "1931"],
+    ["nineteen forty-nine,", "1949,"],
+    ["nineteen fifty-three.", "1953."],
+    ["nineteen fifty-seven,", "1957,"],
+    ["nineteen seventy.", "1970."],
+    ["nineteen ninety-three,", "1993,"],
+    ["Forty years", "40 years"],
+    ["seven years", "7 years"]
+  ],
+  "cover": "cover_short.png"
+}
