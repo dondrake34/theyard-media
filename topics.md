@@ -142,6 +142,9 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [ ] Z. Alexander Looby: the Nashville attorney whose home was bombed on April 19, 1960 (verify)
 - [ ] Jim Zwerg: Fisk exchange student beaten in Montgomery, May 20, 1961 (verify)
 
+- [ ] Vachel Lindsay and the "busboy poet" story: the Evening Star article of Dec 13, 1925 (verify; UVA Library, WETA)
+- [ ] Four Lincoln University Poets (1930) anthology and Lincoln's literary alumni (verify; Lehigh)
+
 ## Ideas from comments
 (Add requests and questions from viewers here, with the date seen.)
 - [ ] Charles Hamilton Houston: the Howard Law dean who trained a generation of civil rights lawyers (verify; BlackPast, Britannica)
@@ -165,7 +168,7 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [ ] Howard's first students (May 1867) and the first graduating class (1870, Normal Department, all women; verify)
 
 - [ ] James Ralston Amos and Thomas Amos: Lincoln's first students who sailed to Liberia as missionaries in 1859 (verify; Inquirer, EBSCO)
-- [ ] Langston Hughes at Lincoln (PA), class of 1929, and the Langston Hughes Memorial Library (verify)
+- [x] Langston Hughes at Lincoln (PA), class of 1929, and the Langston Hughes Memorial Library — ep27
 - [ ] Nnamdi Azikiwe and Kwame Nkrumah: two African independence leaders from one Pennsylvania HBCU (verify)
 
 - [ ] Hallie Quinn Brown: Wilberforce alumna, elocution teacher, women's club leader (verify; Wilberforce, NPS)
