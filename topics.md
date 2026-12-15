@@ -56,7 +56,7 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [ ] Lloyd Gaines: won at the Supreme Court in 1938, then vanished in 1939 (verify; Missouri sources)
 - [ ] Howard Law's 1930s 'brain trust': William Hastie, Leon Ransom, Spottswood Robinson (verify)
 - [x] Mordecai Wyatt Johnson: Howard's first Black president (1926-60), 1928 funding act, the Gandhi talk King heard — ep23
-- [ ] Benjamin Mays: the Morehouse president who mentored a generation (sources: King Institute, Morehouse, Bates)
+- [x] Benjamin Mays: the Morehouse president who mentored a generation — ep28
 - [ ] Howard's 1928 charter amendment and the yearly congressional appropriation fight (verify)
 - [ ] Fellowship House, Philadelphia: the interracial center behind the Gandhi lecture (verify date dispute)
 - [ ] Morehouse's Maroon Tiger and King's essay "The Purpose of Education" (verify year)
@@ -171,6 +171,8 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [x] Langston Hughes at Lincoln (PA), class of 1929, and the Langston Hughes Memorial Library — ep27
 - [ ] Nnamdi Azikiwe and Kwame Nkrumah: two African independence leaders from one Pennsylvania HBCU (verify)
 
+- [ ] Mays's 1968 eulogy for King at Morehouse, and the Mays family buried on Morehouse's campus (verify)
+- [ ] Mays as first Black president of the Atlanta Board of Education (1970s; verify)
 - [ ] Hallie Quinn Brown: Wilberforce alumna, elocution teacher, women's club leader (verify; Wilberforce, NPS)
 - [ ] Central State University's split from Wilberforce (1887 state department, 1947 separation; verify)
 - [ ] Payne Theological Seminary (1894): oldest free-standing Black seminary in the U.S. (verify)
