@@ -1,0 +1,23 @@
+{
+  "header": [
+    "KING'S MENTOR",
+    "MAYS"
+  ],
+  "paras": "all",
+  "end_card": [
+    "Follow for daily HBCU history",
+    "THE YARD",
+    "Who's next?"
+  ],
+  "display": [
+    ["H. B. C. U.,", "HBCU,"],
+    ["nineteen sixteen.", "1916."],
+    ["nineteen twenty,", "1920,"],
+    ["nineteen forty,", "1940,"],
+    ["nineteen sixty-eight,", "1968,"],
+    ["fifteen-year-old", "15-year-old"],
+    ["four months", "4 months"],
+    ["twenty-seven years.", "27 years."]
+  ],
+  "cover": "cover_short.png"
+}
