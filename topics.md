@@ -14,6 +14,7 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [x] **L** Hampton Institute and the Emancipation Oak — ep16 (told through Mary Peake)
 - [x] Lincoln University (PA): the first degree-granting HBCU — ep22
 - [x] Wilberforce University and the AME Church — ep25
+- [x] Shaw University: bricks from campus clay, Tupper's 1865 Bible class, Estey Hall, Leonard Medical School — ep29
 
 ## Civil rights and history-making alumni
 - [x] **L** The Greensboro Four: NC A&T students at the Woolworth's counter (1960) — ep06
@@ -177,3 +178,6 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [ ] Central State University's split from Wilberforce (1887 state department, 1947 separation; verify)
 - [ ] Payne Theological Seminary (1894): oldest free-standing Black seminary in the U.S. (verify)
 - [ ] Salmon P. Chase and the rebuilding of Wilberforce after the 1865 fire (verify donor claims)
+
+- [ ] Leonard Medical School graduates: who were its first doctors (1886) and where did they practice? (verify; NCpedia, UNC)
+- [ ] Estey Hall's rescue: the women's dorm that closed in 1970 and the foundation that saved it (verify dates)
