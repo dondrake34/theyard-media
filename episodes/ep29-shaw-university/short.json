@@ -1,0 +1,16 @@
+{
+  "header": ["THEY MADE THE BRICKS", "SHAW U."],
+  "paras": "all",
+  "end_card": ["Follow for daily HBCU history", "THE YARD", "Who's next?"],
+  "display": [
+    ["H. B. C. U.", "HBCU"],
+    ["eighteen sixty-five,", "1865,"],
+    ["five hundred dollars", "$500"],
+    ["five thousand dollars,", "$5,000,"],
+    ["eighteen seventy-five,", "1875,"],
+    ["eighteen eighty-six,", "1886,"],
+    ["nineteen sixty,", "1960,"],
+    ["four-year", "4-year"]
+  ],
+  "cover": "cover_short.png"
+}
