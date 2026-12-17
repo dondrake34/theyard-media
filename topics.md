@@ -21,7 +21,7 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [x] Thurgood Marshall: Lincoln and Howard Law — ep09
 - [x] Martin Luther King Jr. at Morehouse at 15 — ep02
 - [x] Toni Morrison at Howard — ep26
-- [ ] Oprah Winfrey at Tennessee State
+- [x] Oprah Winfrey at Tennessee State — ep30
 - [x] Katherine Johnson at West Virginia State (NASA "Hidden Figures") — ep07
 - [x] The Tuskegee Airmen trained at Tuskegee Institute — ep19
 - [x] Ella Baker and Shaw University: founding of SNCC (1960) — ep13
@@ -181,3 +181,5 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 
 - [ ] Leonard Medical School graduates: who were its first doctors (1886) and where did they practice? (verify; NCpedia, UNC)
 - [ ] Estey Hall's rescue: the women's dorm that closed in 1970 and the foundation that saved it (verify dates)
+- [ ] Oprah's 1987 gift: $50,000 for 10 TSU scholarships in her father Vernon's name (verify; only UPI so far)
+- [ ] Wilma Rudolph and the Tennessee State Tigerbelles (verify)
