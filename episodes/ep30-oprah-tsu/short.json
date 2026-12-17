@@ -1,0 +1,21 @@
+{
+  "header": [
+    "OPRAH ALMOST SAID",
+    "NO"
+  ],
+  "paras": "all",
+  "end_card": [
+    "Follow for daily HBCU history",
+    "THE YARD",
+    "Who's next?"
+  ],
+  "display": [
+    ["H. B. C. U.,", "HBCU,"],
+    ["H. B. C. U.", "HBCU"],
+    ["nineteen,", "19,"],
+    ["nineteen eighty-seven,", "1987,"],
+    ["twenty twenty-three,", "2023,"],
+    ["one credit", "1 credit"]
+  ],
+  "cover": "cover_short.png"
+}
