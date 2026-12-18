@@ -1,0 +1,23 @@
+{
+  "header": [
+    "SPELMAN'S FIRST",
+    "GRADUATES"
+  ],
+  "paras": "all",
+  "end_card": [
+    "Follow for daily HBCU history",
+    "THE YARD",
+    "Who's next?"
+  ],
+  "display": [
+    ["H. B. C. U.", "HBCU"],
+    ["eighteen eighty-one.", "1881."],
+    ["twenty years,", "20 years,"],
+    ["nineteen oh one,", "1901,"],
+    ["eighteen eighty-seven,", "1887,"],
+    ["eighteen ninety-seven,", "1897,"],
+    ["eighteen sixty-seven.", "1867."],
+    ["nineteen twenty-four,", "1924,"]
+  ],
+  "cover": "cover_short.png"
+}
