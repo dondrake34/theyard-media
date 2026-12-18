@@ -124,7 +124,10 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [ ] Atlanta University's founders: Frederick Ayer, Edmund Asa Ware and the 1865 boxcar classes (verify; AUC archives)
 - [ ] Atlanta churches moved for stadiums: Friendship Baptist and Mount Vernon Baptist (2014) (verify; AJC)
 - [ ] Clark College + Atlanta University merge into Clark Atlanta University (1988) (verify)
-- [ ] Spelman's first graduates (1901): Jane Anna Granderson and Claudia White (verify)
+- [x] Spelman's first graduates (1901): Jane Anna Granderson and Claudia White — ep31
+- [ ] Claudia White Harreld: Spelman's first alumnae leader (Alumnae Association president from 1923; verify, NAASC) and her daughter, pianist Josephine Harreld Love (verify)
+- [ ] Kemper Harreld: founder of the Morehouse College Glee Club (verify dates: 1911 vs 1927)
+- [ ] The 1929 Atlanta University affiliation: how Spelman, Morehouse and Atlanta University became the AUC (verify 1924 vs 1929)
 
 - [ ] Hiram Revels's own story: AME minister, Civil War chaplain, Senate speech for integrated schools (verify; Senate.gov, NPS)
 - [ ] Medgar Evers at Alcorn: football, the Army in WWII, and his path to the NAACP (verify grad year: 1950 vs 1952)

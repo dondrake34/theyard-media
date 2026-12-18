@@ -2,7 +2,8 @@
 
 Short, made 2026-12-18 (Friday) for X + Instagram (46 days after 2026-11-02) + TikTok (Friday), 6 PM CT.
 Category: school origin / firsts; Spelman follow-up for TikTok's best seller (ep11), per the 2026-12-13 weekly order.
-Voice: ElevenLabs Terrance, eleven_v4, 1 take (flow `x46BdgWxHlCEWRKaNgFM`, speech node `ppkjRRxXgXmM5639lmvu`).
+Voice: ElevenLabs Terrance, eleven_v4, 1 take (flow `x46BdgWxHlCEWRKaNgFM`, speech node `ppkjRRxXgXmM5639lmvu`), 75.5 s;
+transcript (scribe node `rE8GaIH9BKznp4arV9da`) 100% match, H. B. C. U. x2 spoken as letters. Final Short 79.5 s.
 WebFetch could not reach spelman.edu, georgiaencyclopedia.org, glamportal.auctr.edu or kcac.kennesaw.edu (DNS blocked);
 claims checked against search-result excerpts.
 
