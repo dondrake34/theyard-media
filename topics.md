@@ -62,6 +62,10 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [ ] Fellowship House, Philadelphia: the interracial center behind the Gandhi lecture (verify date dispute)
 - [ ] Morehouse's Maroon Tiger and King's essay "The Purpose of Education" (verify year)
 
+- [x] Hallie Quinn Brown: Wilberforce 1873, elocution, Queen Victoria, NACW president — ep32
+- [ ] Hallie Q. Brown and Allen University / Tuskegee years (verify dates; sources disagree)
+- [ ] Homespun Heroines (1926): the women Hallie Q. Brown profiled (verify)
+
 - [ ] Ella Sheppard: Jubilee Singers pianist, born into slavery (verify; Fisk, Tennessee Encyclopedia)
 - [ ] Jubilee Hall: "the South's first permanent structure built for the education of Black students" (Fisk) — wording varies, verify
 - [ ] Fisk Jubilee Singers' 2021 Grammy (Best Roots Gospel Album; verify) — modern follow-up to ep04
