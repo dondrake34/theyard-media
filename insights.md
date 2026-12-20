@@ -2,6 +2,19 @@
 
 Updated every Sunday from analytics. Newest first. Include numbers.
 
+## Week 8 review (2026-12-20; covers Dec 13 to Dec 20)
+- Instagram: followers 80 -> 156 in a week (Dec 12-15 alone +83). ep31 Spelman's first graduates is the week's hit: 1,596 views, 1,345 reach,
+  29.5 s avg watch (best of any Reel), 47.9% skip, 81 shares, 26 saves in ~42 h. ep29 Shaw 210 (11.1 s avg watch, 1 share), ep27 Langston Hughes 158
+  (18.8 s, 0 shares). Back catalog: Morehouse in Augusta 3,247 (131 shares, 57 saves), Lincoln (PA) 2,393 (186 likes, 11 comments).
+  30-day IG: 14,595 views, 11,368 reach, 363 shares, 615 saves.
+- TikTok: ep31 Spelman first grads 730 views, 68 likes, 10 shares in ~1.7 days (better start than Morehouse's 619). ep11 Spelman founding 8,153 views,
+  1,700 likes, 198 shares. Followers 79 -> 89 (+6 on Dec 19 alone). Views on >1-min videos in 30 days: 11,201 (11.2% of the Creator Rewards 100k).
+- X: still 0 followers after 4 weeks of daily posts; this week's posts got 2-12 impressions each. Alcorn (Nov 25) is still the only post with real
+  engagement (214 impressions, 10 likes, 6 reposts). Daily X posting alone is not finding an audience.
+- Signal: Spelman wins on both platforms every time, and a famous school + "first"/origin twist beats biographies of famous alumni on Instagram.
+  Next week: Fisk (Jubilee Hall), Morehouse (King's student essay) and Spelman (how it got its name) on the IG/TikTok days; lesser-known
+  stories go to X-only days.
+
 ## Week 7 review (2026-12-13; covers Dec 6 to Dec 13)
 - Instagram: followers 26 -> 80 in a week (59 on Dec 12). ep18 Morehouse in Augusta keeps growing: 3,064 views, 2,566 reach, 26.1 s avg watch,
   131 shares, 50 saves. ep22 Lincoln (PA) is the new #2: 2,245 views, 19.4 s avg watch, 173 likes, 91 shares, 11 comments (most comments

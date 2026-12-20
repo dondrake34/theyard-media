@@ -34,6 +34,7 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [x] "The Yard": what it means and why it matters — ep05
 - [ ] The Divine Nine: what Black Greek-letter organizations stand for
 - [ ] Step shows: history of stepping
+- [x] Southern University's Human Jukebox and Isaac "Doc" Greggs — ep33
 - [ ] The Bayou Classic (Grambling vs Southern)
 - [ ] The Magic City Classic (Alabama A&M vs Alabama State)
 - [ ] The Honda Battle of the Bands
@@ -70,7 +71,19 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [ ] Jubilee Hall: "the South's first permanent structure built for the education of Black students" (Fisk) — wording varies, verify
 - [ ] Fisk Jubilee Singers' 2021 Grammy (Best Roots Gospel Album; verify) — modern follow-up to ep04
 
-## Next week's order (set 2026-12-13 weekly review)
+## Next week's order (set 2026-12-20 weekly review)
+Due slots: X daily; Instagram Tue 12/22, Thu 12/24, Sat 12/26 (even days after 2026-11-02); TikTok Fri 12/25.
+Mon 12/21 (X): Ella Sheppard, Fisk Jubilee Singers pianist, born into slavery (verify; Fisk, Tennessee Encyclopedia) ·
+Tue 12/22 (X + IG): famous-school first — Fisk's Jubilee Hall, built with the singers' tour money (verify wording) ·
+Wed 12/23 (X): Lloyd Gaines: won at the Supreme Court in 1938, then vanished (verify; Missouri sources) ·
+Thu 12/24 (X + IG): famous school + famous alum — King's Maroon Tiger essay "The Purpose of Education" at Morehouse (verify year) ·
+Fri 12/25 (X + TikTok): Spelman again for TikTok — how Spelman got its name (Rockefeller gift, Laura Spelman's parents; verify) ·
+Sat 12/26 (X + IG): George Washington Carver's lab at Tuskegee (story arc) ·
+Sun 12/27 (X): band follow-up — the Bayou Classic, Grambling vs Southern (verify first year).
+Why: Spelman won both platforms again this week (ep31 IG 1,596 views with a record 29.5 s avg watch; TikTok Spelman founding 8,153);
+famous schools with a "first" twist hold attention, while less-known schools (Shaw 210) and alum bios (Langston on IG 158) stay flat.
+
+## Earlier order (set 2026-12-13 weekly review)
 Due slots: X daily; Instagram Mon 12/14, Wed 12/16, Fri 12/18, Sun 12/20 (even days after 2026-11-02); TikTok Fri 12/18.
 Mon 12/14 (X + IG): famous-alum origin at a school that already hit on IG — Langston Hughes at Lincoln (PA), class of 1929 (verify) ·
 Tue 12/15 (X): Benjamin Mays, the Morehouse president who mentored a generation (King Institute, Morehouse, Bates) ·
