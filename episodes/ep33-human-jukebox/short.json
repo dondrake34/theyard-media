@@ -1,0 +1,23 @@
+{
+  "header": [
+    "THE HUMAN JUKEBOX",
+    "SOUTHERN U."
+  ],
+  "paras": "all",
+  "end_card": [
+    "Follow for daily HBCU history",
+    "THE YARD",
+    "Who's next?"
+  ],
+  "display": [
+    ["H. B. C. U.", "HBCU"],
+    ["nineteen forty-seven", "1947"],
+    ["nineteen sixty-nine,", "1969,"],
+    ["thirty-six", "36"],
+    ["top forty", "top 40"],
+    ["two thousand five.", "2005."],
+    ["twenty thirteen,", "2013,"],
+    ["eighty-five.", "85."]
+  ],
+  "cover": "cover_short.png"
+}
