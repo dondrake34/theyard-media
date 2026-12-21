@@ -67,7 +67,9 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [ ] Hallie Q. Brown and Allen University / Tuskegee years (verify dates; sources disagree)
 - [ ] Homespun Heroines (1926): the women Hallie Q. Brown profiled (verify)
 
-- [ ] Ella Sheppard: Jubilee Singers pianist, born into slavery (verify; Fisk, Tennessee Encyclopedia)
+- [x] Ella Sheppard: Jubilee Singers pianist, born into slavery — ep34
+- [ ] Simon Sheppard and the Nashville hack drivers who bought their own freedom (verify; TSU, Tennessee Encyclopedia)
+- [ ] Clinton Fisk: the Union general the school is named for, and Ella's son Clinton Fisk Moore (verify)
 - [ ] Jubilee Hall: "the South's first permanent structure built for the education of Black students" (Fisk) — wording varies, verify
 - [ ] Fisk Jubilee Singers' 2021 Grammy (Best Roots Gospel Album; verify) — modern follow-up to ep04
 
