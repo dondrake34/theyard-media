@@ -70,7 +70,7 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [x] Ella Sheppard: Jubilee Singers pianist, born into slavery — ep34
 - [ ] Simon Sheppard and the Nashville hack drivers who bought their own freedom (verify; TSU, Tennessee Encyclopedia)
 - [ ] Clinton Fisk: the Union general the school is named for, and Ella's son Clinton Fisk Moore (verify)
-- [ ] Jubilee Hall: "the South's first permanent structure built for the education of Black students" (Fisk) — wording varies, verify
+- [x] Jubilee Hall: the Fisk dorm paid for with the Jubilee Singers' songs — ep35
 - [ ] Fisk Jubilee Singers' 2021 Grammy (Best Roots Gospel Album; verify) — modern follow-up to ep04
 
 ## Next week's order (set 2026-12-20 weekly review)
@@ -205,3 +205,6 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [ ] Estey Hall's rescue: the women's dorm that closed in 1970 and the foundation that saved it (verify dates)
 - [ ] Oprah's 1987 gift: $50,000 for 10 TSU scholarships in her father Vernon's name (verify; only UPI so far)
 - [ ] Wilma Rudolph and the Tennessee State Tigerbelles (verify)
+
+- [ ] The Jubilee Singers' December 2026 return to Westminster Abbey, first since the 19th century (verify it took place; only previews found on 12/22)
+- [ ] Queen Victoria's portrait of the Jubilee Singers: commissioned or gift? painter Havel/Havell (verify; UK National Archives, Fisk)
