@@ -565,7 +565,7 @@ def s0(cr, t):  # hook: a dorm paid for with songs; 150 this year; students stil
     layer(cr, pop, lambda: (text(cr, "A DORM", 460, 330, 130, (1, 1, 1), outline=INK),
                             pop_text(cr, "PAID FOR", 460, 480, 110, t, beat(i, "paid for"), color=GOLDC, outline=INK),
                             pop_text(cr, "WITH SONGS", 460, 600, 100, t, beat(i, "with songs."), color=GOLDC, outline=INK)))
-    badge(cr, 440, 350, 230, "150", "YEARS", prog(t, beat(i, "a hundred and fifty"), 0.45))
+    badge(cr, 440, 300, 210, "150", "YEARS", prog(t, beat(i, "a hundred and fifty"), 0.45))
     ts = beat(i, "and students")
     for k in range(4):
         q = prog(t, ts + k * 0.12, 0.4)
@@ -582,9 +582,9 @@ def s1(cr, t):  # Jubilee Hall, Fisk, Nashville; 1871: no hall, decaying barrack
     def one():
         bg(cr, SKY, BG); ground(cr, 940, (0.55, 0.70, 0.45))
         jubilee_hall(cr, 1300, 942, 0.98)
-        pop_text(cr, "JUBILEE HALL", 500, 380, 92, t, beat(i, "Jubilee Hall,"), color=MAROON, outline=(1, 1, 1))
-        pop_text(cr, "Fisk University", 500, 500, 72, t, beat(i, "Fisk University"), color=FISK_BLUE, outline=(1, 1, 1))
-        pop_text(cr, "Nashville", 500, 600, 64, t, beat(i, "Nashville."), color=TEXT, outline=(1, 1, 1))
+        pop_text(cr, "JUBILEE HALL", 500, 230, 92, t, beat(i, "Jubilee Hall,"), color=MAROON, outline=(1, 1, 1))
+        pop_text(cr, "Fisk University", 500, 345, 72, t, beat(i, "Fisk University"), color=FISK_BLUE, outline=(1, 1, 1))
+        pop_text(cr, "Nashville", 500, 445, 64, t, beat(i, "Nashville."), color=TEXT, outline=(1, 1, 1))
         for k in range(3):
             student(cr, 330 + k * 170, 990, 0.95, t, k)
     layer(cr, 1 - prog(t, tb - 0.1, 0.35), one)
@@ -692,7 +692,7 @@ def s4(cr, t):  # Bo: part nobody tells you; built on the site of a Union fort; 
     def two():
         bg(cr, SKY, BG); ground(cr, 940, (0.55, 0.70, 0.45))
         jubilee_hall(cr, 1240, 942, 0.98)
-        pop_text(cr, "NOW: STUDENTS", 480, 330, 88, t, beat(i, "hold students."), color=FISK_BLUE, outline=(1, 1, 1))
+        pop_text(cr, "NOW: STUDENTS", 490, 330, 76, t, beat(i, "hold students."), color=FISK_BLUE, outline=(1, 1, 1))
         for k in range(4):   # 1870s students
             (woman if k % 2 == 0 else man)(cr, 190 + k * 185, 985, 0.98, t + k,
                                            **({'dress': DRESSES[k]} if k % 2 == 0 else {'suit': COATS[k]}))
@@ -750,7 +750,7 @@ def s6(cr, t):  # today: National Historic Landmark, first-year women live there
     def one():
         bg(cr, (0.62, 0.80, 0.94), BG); ground(cr, 940, (0.50, 0.70, 0.42))
         jubilee_hall(cr, 1260, 942, 1.0)
-        badge(cr, 420, 330, 235, "NATIONAL", "LANDMARK", prog(t, beat(i, "National Historic"), 0.45) * (1 if t < tv else 0))
+        badge(cr, 430, 265, 205, "NATIONAL", "LANDMARK", prog(t, beat(i, "National Historic"), 0.45) * (1 if t < tv else 0))
         tf = beat(i, "first-year women")
         for k in range(4):
             q = prog(t, tf + k * 0.12, 0.4)
@@ -759,7 +759,7 @@ def s6(cr, t):  # today: National Historic Landmark, first-year women live there
         if t > tv:
             singers(cr, 560, 990, 0.72 * back_out(prog(t, tv, 0.5)), t, pose="sing", gap=118)
             notes_rise(cr, 620, 600, t, tv, n=7, spread=900)
-            pop_text(cr, "RAISED BY SONG", 480, 330, 96, t, tv + 0.1, color=MAROON, outline=(1, 1, 1))
+            pop_text(cr, "RAISED BY SONG", 520, 300, 84, t, tv + 0.1, color=MAROON, outline=(1, 1, 1))
     layer(cr, 1 - prog(t, tq - 0.1, 0.35), one)
 
     def two():

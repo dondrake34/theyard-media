@@ -3,6 +3,8 @@
 Short, made 2026-12-22 (Tuesday) for X and Instagram (50 days after 2026-11-02, even = Instagram day; TikTok Fridays only), 6 PM CT.
 Topic from the 2026-12-20 weekly order. Follow-up to ep04 (Jubilee Singers) and ep34 (Ella Sheppard).
 Voice: ElevenLabs Terrance, eleven_v4, flow `tQ2Ma4SFoyeONtBm9Bxa`, speech node `JjYsgzmq5L9CudQ4GPHE`.
+Voice 77.1 s, 1 take, transcript (scribe node `COX5oJhP44bLA7sw3oCy`) 100% match, H. B. C. U. x2 spoken as letters. Final Short 81.1 s.
+ElevenLabs refused every run from about 17:40 to 18:15 UTC or later (database error 411, nothing charged); worked at 18:45 UTC.
 WebFetch could not reach npgallery.nps.gov, nashvillesites.org, en.wikipedia.org or axios.com (blocked); claims checked against search-result excerpts.
 
 ## Claims and sources (two or more each)
