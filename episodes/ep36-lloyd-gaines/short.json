@@ -1,0 +1,14 @@
+{
+  "header": ["LLOYD GAINES", "VANISHED"],
+  "paras": "all",
+  "end_card": ["Follow for daily HBCU history", "THE YARD", "Who's next?"],
+  "display": [
+    ["H. B. C. U.", "HBCU"],
+    ["nineteen thirty-eight,", "1938,"],
+    ["December twelfth,", "December 12,"],
+    ["March nineteenth,", "March 19,"],
+    ["nineteen thirty-nine,", "1939,"],
+    ["two thousand six,", "2006,"]
+  ],
+  "cover": "cover_short.png"
+}

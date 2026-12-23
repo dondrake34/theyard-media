@@ -47,7 +47,7 @@ def captions():
             cur.append(k)
             nxt = toks[k + 1] if k + 1 < len(toks) else ""
             letter = re.fullmatch(r"[A-Z]\.", t) is not None
-            if t[-1] in ".?!" and not (letter and re.fullmatch(r"[A-Z]\.('s)?[,;:]?", nxt or "x")) and not (t == "D." and nxt):
+            if t[-1] in ".?!" and not (letter and re.fullmatch(r"[A-Z]\.('s)?[,;:]?", nxt or "x")) and not (t in ("D.", "St.") and nxt):
                 sents.append(cur); cur = []
         if cur:
             sents.append(cur)
