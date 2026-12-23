@@ -1,6 +1,6 @@
 # Monetization progress
 
-Updated 2026-12-22 by the daily run. Source: FavStash analytics snapshots (`metrics/snapshots.jsonl`). Rolling windows marked * have less history than the window so far.
+Updated 2026-12-23 by the daily run. Source: FavStash analytics snapshots (`metrics/snapshots.jsonl`). Rolling windows marked * have less history than the window so far.
 
 ## X Creator Revenue Sharing — Premium + 500 verified followers + 5,000,000 organic impressions/3 months (check X → Monetization settings)
 
@@ -15,7 +15,7 @@ Updated 2026-12-22 by the daily run. Source: FavStash analytics snapshots (`metr
 | Requirement | Now | Target | Progress |
 |---|---|---|---|
 | followers | 91 | 10,000 | 0.9% |
-| views on >1-min videos (30d) | 11,597 | 100,000 | 11.6% |
+| views on >1-min videos (30d) | 10,942 | 100,000 | 10.9% |
 
 ## TikTok LIVE gifts — 1,000 followers
 
