@@ -55,7 +55,9 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [ ] **L** The 1890 universities and extension: Black county agents who brought farming science to rural families (e.g. Tuskegee's Movable School; verify)
 
 - [x] Charles Hamilton Houston: Howard Law dean, NAACP strategy, Gaines 1938 — ep21
-- [ ] Lloyd Gaines: won at the Supreme Court in 1938, then vanished in 1939 (verify; Missouri sources)
+- [x] Lloyd Gaines: won at the Supreme Court in 1938, then vanished in 1939 — ep36
+- [ ] Lincoln University (MO): the school founded with Black Civil War soldiers' own pay, 62nd and 65th U.S. Colored Infantry (verify amounts; Lincoln, BlackPast)
+- [ ] Lincoln University School of Law, St. Louis (1939-1955), in Annie Malone's former Poro College (verify)
 - [ ] Howard Law's 1930s 'brain trust': William Hastie, Leon Ransom, Spottswood Robinson (verify)
 - [x] Mordecai Wyatt Johnson: Howard's first Black president (1926-60), 1928 funding act, the Gandhi talk King heard — ep23
 - [x] Benjamin Mays: the Morehouse president who mentored a generation — ep28
