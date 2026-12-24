@@ -63,7 +63,9 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [x] Benjamin Mays: the Morehouse president who mentored a generation — ep28
 - [ ] Howard's 1928 charter amendment and the yearly congressional appropriation fight (verify)
 - [ ] Fellowship House, Philadelphia: the interracial center behind the Gandhi lecture (verify date dispute)
-- [ ] Morehouse's Maroon Tiger and King's essay "The Purpose of Education" (verify year)
+- [x] Morehouse's Maroon Tiger and King's essay "The Purpose of Education" (Jan-Feb 1947) — ep37
+- [ ] King's 1946 letter "Kick Up Dust" to the Atlanta Constitution, written at 17 (own episode; verify which murders)
+- [ ] The Athenaeum (1898) to the Maroon Tiger (1925): Morehouse's student press (verify rename date)
 
 - [x] Hallie Quinn Brown: Wilberforce 1873, elocution, Queen Victoria, NACW president — ep32
 - [ ] Hallie Q. Brown and Allen University / Tuskegee years (verify dates; sources disagree)
