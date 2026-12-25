@@ -148,6 +148,9 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [ ] Atlanta churches moved for stadiums: Friendship Baptist and Mount Vernon Baptist (2014) (verify; AJC)
 - [ ] Clark College + Atlanta University merge into Clark Atlanta University (1988) (verify)
 - [x] Spelman's first graduates (1901): Jane Anna Granderson and Claudia White — ep31
+- [x] How Spelman got its name: Laura Spelman Rockefeller and her antislavery parents — ep38
+- [ ] Sisters Chapel at Spelman (1927): the two sisters it's named for, and April 1968 when King's body lay there (verify dates and hours)
+- [ ] How other HBCUs got their names (follow-up to ep38's question; verify each)
 - [ ] Claudia White Harreld: Spelman's first alumnae leader (Alumnae Association president from 1923; verify, NAASC) and her daughter, pianist Josephine Harreld Love (verify)
 - [ ] Kemper Harreld: founder of the Morehouse College Glee Club (verify dates: 1911 vs 1927)
 - [ ] The 1929 Atlanta University affiliation: how Spelman, Morehouse and Atlanta University became the AUC (verify 1924 vs 1929)
