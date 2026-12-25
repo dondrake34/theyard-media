@@ -1,0 +1,14 @@
+{
+  "header": ["WHO WAS", "SPELMAN?"],
+  "paras": "all",
+  "end_card": ["Follow for daily HBCU history", "THE YARD", "Which name next?"],
+  "display": [
+    ["H. B. C. U.", "HBCU"],
+    ["eighteen eighty-one,", "1881,"],
+    ["eighteen eighty-two,", "1882,"],
+    ["eighteen eighty-four,", "1884,"],
+    ["two hundred fifty dollars.", "$250."],
+    ["nineteen twenty-four,", "1924,"]
+  ],
+  "cover": "cover_short.png"
+}
