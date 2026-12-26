@@ -45,7 +45,7 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [x] Why HBCUs exist: the laws that made them necessary (Morrill Act of 1890) — ep03
 - [ ] The HBCU that started in a railroad car / unusual first campuses (verify)
 - [ ] HBCUs produce a large share of Black doctors and engineers (find current stats)
-- [ ] George Washington Carver's lab at Tuskegee
+- [x] George Washington Carver's lab at Tuskegee — ep39
 - [ ] The first HBCU football game (verify date and teams)
 - [ ] HBCU women who changed science
 - [ ] Famous HBCU commencement speakers
@@ -139,6 +139,8 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [ ] Octavius Catto: Institute for Colored Youth teacher and civil rights figure in Philadelphia (verify)
 - [x] Lincoln University (PA) vs. Cheyney: "oldest" vs. "first degree-granting" HBCU explainer — covered in ep22
 
+- [ ] Carver before Congress: the January 1921 Ways and Means peanut testimony (verify how his time was extended)
+- [ ] Thomas Monroe Campbell and the Jesup Wagon: Tuskegee's movable school (verify his "first" as an extension agent; Encyclopedia of Alabama, NPS)
 - [ ] Lewis Adams: the formerly enslaved tradesman who helped bring Tuskegee to life (verify trades; Wikipedia, NPS tuin)
 - [ ] Robert R. Taylor: first accredited Black architect (MIT), designed Tuskegee buildings students built (verify; NPS "One Brick at a Time")
 - [ ] Olivia Davidson: Tuskegee co-founder/fundraiser (verify; NPS, Encyclopedia of Alabama)
