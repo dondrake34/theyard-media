@@ -1,0 +1,13 @@
+{
+  "header": ["CARVER'S FIRST LAB", "WAS TRASH"],
+  "paras": "all",
+  "end_card": ["Follow for daily HBCU history", "THE YARD", "What did you learn in school?"],
+  "display": [
+    ["H. B. C. U.", "HBCU"],
+    ["eighteen ninety-six,", "1896,"],
+    ["nineteen oh six,", "1906,"],
+    ["forty-seven years", "47 years"],
+    ["nineteen forty-three.", "1943."]
+  ],
+  "cover": "cover_short.png"
+}
