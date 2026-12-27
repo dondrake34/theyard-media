@@ -2,6 +2,20 @@
 
 Updated every Sunday from analytics. Newest first. Include numbers.
 
+## Week 9 review (2026-12-27; covers Dec 20 to Dec 27)
+- Instagram had its biggest week by far: 13,264 views on Dec 25 alone (best day before this week: 1,558 on Dec 5) and 17,409 more
+  so far on Dec 26-27. New followers: 65 on Dec 24, 183 on Dec 25. 30-day totals through Dec 25: 46,230 views, 29,910 reach, 1,488 shares, 1,007 saves, 684 new followers.
+- Two things drove it. (1) ep33 Human Jukebox: 8,161 views, 893 likes, 352 shares, 41 comments, 31.9 s avg watch, the best Reel ever.
+  (2) The 17 one-per-school Reels posted outside FavStash on Dec 24-25: NC Central 2,371 views, 163 shares, 42.6 s avg watch, 38% skip;
+  Southern 1,317 views, 49 shares, 32.5 s. They get about 89 (NCCU) and 46 (Southern) shares per 1,000 reached.
+- Daily episodes: ep35 Jubilee Hall 1,300 (32.7% skip, but only 6 shares); ep39 Carver 348 in ~17.6 h (27.1 s avg watch, 36.1% skip);
+  ep37 King's essay 177 (37.2 s avg watch, 50.3% skip, 0 shares).
+- TikTok: followers 89 -> 97. ep38 Spelman name 944 views, 33 shares in ~1.7 days (ep31 Spelman first grads had 730 at the same age, now 1,279).
+  ep11 Spelman founding 9,136 views, 219 shares. Views on >1-min videos in 30 days: 9,872 (9.9% of the Creator Rewards 100k).
+- X: 1 follower, 0-7 impressions on each of this week's posts, 3 likes in total. Still not finding an audience.
+- Signal: school pride gets shared. Bands and a single named school beat biographies and essays on shares. Next week puts band and
+  school-pride topics on Instagram days, biographies on X-only days, and Spelman/Morehouse stays the TikTok pick.
+
 ## Week 8 review (2026-12-20; covers Dec 13 to Dec 20)
 - Instagram: followers 80 -> 156 in a week (Dec 12-15 alone +83). ep31 Spelman's first graduates is the week's hit: 1,596 views, 1,345 reach,
   29.5 s avg watch (best of any Reel), 47.9% skip, 81 shares, 26 saves in ~42 h. ep29 Shaw 210 (11.1 s avg watch, 1 share), ep27 Langston Hughes 158

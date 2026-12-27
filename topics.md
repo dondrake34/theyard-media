@@ -35,7 +35,7 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [ ] The Divine Nine: what Black Greek-letter organizations stand for
 - [ ] Step shows: history of stepping
 - [x] Southern University's Human Jukebox and Isaac "Doc" Greggs — ep33
-- [ ] The Bayou Classic (Grambling vs Southern)
+- [x] The Bayou Classic (Grambling vs Southern) — ep40
 - [ ] The Magic City Classic (Alabama A&M vs Alabama State)
 - [ ] The Honda Battle of the Bands
 - [ ] Your first week at an HBCU (second person, warm)
@@ -77,7 +77,24 @@ Every fact still gets two sources at production time. These are leads, not verif
 - [x] Jubilee Hall: the Fisk dorm paid for with the Jubilee Singers' songs — ep35
 - [ ] Fisk Jubilee Singers' 2021 Grammy (Best Roots Gospel Album; verify) — modern follow-up to ep04
 
-## Next week's order (set 2026-12-20 weekly review)
+## Next week's order (set 2026-12-27 weekly review)
+Due slots: X daily; Instagram Mon 12/28, Wed 12/30, Fri 1/1, Sun 1/3 (even days after 2026-11-02); TikTok Fri 1/1.
+Mon 12/28 (X + IG): band follow-up — Grambling's World Famed Tiger Marching Band (verify founding and Super Bowl I claim) ·
+Tue 12/29 (X): alum — Wilma Rudolph and the Tennessee State Tigerbelles (verify) ·
+Wed 12/30 (X + IG): school pride — NC Central's origin (James E. Shepard, 1910; verify), since the NCCU Reel was shared most ·
+Thu 12/31 (X): Watch Night / Emancipation, only with a verified HBCU tie; otherwise Lewis Adams of Tuskegee ·
+Fri 1/1 (X + IG + TikTok): Spelman again — Sisters Chapel (verify dates and April 1968) ·
+Sat 1/2 (X): Robert R. Taylor, the MIT architect behind Tuskegee's student-built campus (story arc) ·
+Sun 1/3 (X + IG): FAMU or Texas Southern school-pride story (verify).
+Why: ep33 (band) and the one-school Reels got the most shares this week; biographies and essays (ep37, 177 views, 0 shares) did not travel.
+
+- [ ] Grambling's World Famed Tiger Marching Band (follow-up to ep33 and ep40; verify)
+- [ ] NC Central: James E. Shepard and the school he opened in Durham in 1910 (verify)
+- [ ] Eddie Robinson: Grambling's coach for five-plus decades (verify wins and years)
+- [ ] Collie Nicholson: the Grambling publicist credited with the Bayou Classic idea (verify; R.L. Stockard shared credit)
+- [ ] Doug Williams: from Grambling to Super Bowl XXII (own episode; verify the freshman-year conflict)
+
+## Earlier order (set 2026-12-20 weekly review)
 Due slots: X daily; Instagram Tue 12/22, Thu 12/24, Sat 12/26 (even days after 2026-11-02); TikTok Fri 12/25.
 Mon 12/21 (X): Ella Sheppard, Fisk Jubilee Singers pianist, born into slavery (verify; Fisk, Tennessee Encyclopedia) ·
 Tue 12/22 (X + IG): famous-school first — Fisk's Jubilee Hall, built with the singers' tour money (verify wording) ·

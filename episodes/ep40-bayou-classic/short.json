@@ -1,0 +1,19 @@
+{
+  "header": ["THE BAYOU CLASSIC", "SINCE 1974"],
+  "paras": "all",
+  "end_card": ["Follow for daily HBCU history", "THE YARD", "Southern or Grambling?"],
+  "display": [
+    ["H. B. C. U.", "HBCU"],
+    ["nineteen seventy-four,", "1974,"],
+    ["seventy-six thousand", "76,000"],
+    ["nineteen thirty-two.", "1932."],
+    ["November twenty-third,", "November 23,"],
+    ["twenty-one to nothing.", "21 to 0."],
+    ["nineteen eighty-eight,", "1988,"],
+    ["nineteen seventy-five,", "1975,"],
+    ["two thousand five,", "2005,"],
+    ["fifty-third", "53rd"],
+    ["thirty-one to twenty-nine.", "31 to 29."]
+  ],
+  "cover": "cover_short.png"
+}
