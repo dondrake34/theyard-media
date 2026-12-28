@@ -1,0 +1,18 @@
+{
+  "header": ["THE FIRST SUPER BOWL", "GRAMBLING"],
+  "paras": "all",
+  "end_card": ["Follow for daily HBCU history", "THE YARD", "Best band in the land?"],
+  "display": [
+    ["H. B. C. U.", "HBCU"],
+    ["nineteen sixty-seven,", "1967,"],
+    ["nineteen twenty-six.", "1926."],
+    ["forty-one years.", "41 years."],
+    ["nineteen fifty-two,", "1952,"],
+    ["Hutchinson Junior,", "Hutchinson Jr.,"],
+    ["thirty-five years.", "35 years."],
+    ["nineteen seventy-two,", "1972,"],
+    ["Doctor Nikole", "Dr. Nikole"],
+    ["one hundred.", "100."]
+  ],
+  "cover": "cover_short.png"
+}
