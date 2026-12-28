@@ -88,7 +88,8 @@ Sat 1/2 (X): Robert R. Taylor, the MIT architect behind Tuskegee's student-built
 Sun 1/3 (X + IG): FAMU or Texas Southern school-pride story (verify).
 Why: ep33 (band) and the one-school Reels got the most shares this week; biographies and essays (ep37, 177 views, 0 shares) did not travel.
 
-- [ ] Grambling's World Famed Tiger Marching Band (follow-up to ep33 and ep40; verify)
+- [x] Grambling's World Famed Tiger Marching Band (follow-up to ep33 and ep40) — ep41
+- [ ] Ralph Waldo Emerson "Prez" Jones: started Grambling's band, coached its baseball team, ran the school 1936-77 (own episode; verify)
 - [ ] NC Central: James E. Shepard and the school he opened in Durham in 1910 (verify)
 - [ ] Eddie Robinson: Grambling's coach for five-plus decades (verify wins and years)
 - [ ] Collie Nicholson: the Grambling publicist credited with the Bayou Classic idea (verify; R.L. Stockard shared credit)
