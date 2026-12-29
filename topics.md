@@ -231,7 +231,10 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 - [ ] Leonard Medical School graduates: who were its first doctors (1886) and where did they practice? (verify; NCpedia, UNC)
 - [ ] Estey Hall's rescue: the women's dorm that closed in 1970 and the foundation that saved it (verify dates)
 - [ ] Oprah's 1987 gift: $50,000 for 10 TSU scholarships in her father Vernon's name (verify; only UPI so far)
-- [ ] Wilma Rudolph and the Tennessee State Tigerbelles (verify)
+- [x] Wilma Rudolph and the Tennessee State Tigerbelles — ep42
+- [ ] Coach Ed Temple: 40 Olympians and 23 medals over his career at Tennessee State (own episode; verify, sources differ on tenure)
+- [ ] Wilma Rudolph's May 1963 protest at a segregated Clarksville restaurant (verify; Clio)
+- [ ] Wyomia Tyus: Tigerbelle who won the 100 m in 1964 and 1968 (verify)
 
 - [ ] The Jubilee Singers' December 2026 return to Westminster Abbey, first since the 19th century (verify it took place; only previews found on 12/22)
 - [ ] Queen Victoria's portrait of the Jubilee Singers: commissioned or gift? painter Havel/Havell (verify; UK National Archives, Fisk)
