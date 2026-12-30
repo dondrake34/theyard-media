@@ -90,7 +90,9 @@ Why: ep33 (band) and the one-school Reels got the most shares this week; biograp
 
 - [x] Grambling's World Famed Tiger Marching Band (follow-up to ep33 and ep40) — ep41
 - [ ] Ralph Waldo Emerson "Prez" Jones: started Grambling's band, coached its baseball team, ran the school 1936-77 (own episode; verify)
-- [ ] NC Central: James E. Shepard and the school he opened in Durham in 1910 (verify)
+- [x] NC Central: James E. Shepard, sold in 1915, burned in 1925 — ep43
+- [ ] Olivia Sage: the New York philanthropist whose gifts reached several Black schools (verify which)
+- [ ] Durham's Black Wall Street: Parrish Street and NC Mutual, co-founded 1898 (verify founders; ties to Shepard and NC Central)
 - [ ] Eddie Robinson: Grambling's coach for five-plus decades (verify wins and years)
 - [ ] Collie Nicholson: the Grambling publicist credited with the Bayou Classic idea (verify; R.L. Stockard shared credit)
 - [ ] Doug Williams: from Grambling to Super Bowl XXII (own episode; verify the freshman-year conflict)
