@@ -1,0 +1,39 @@
+{
+ "header": [
+  "THIS HBCU WAS SOLD",
+  "THEN IT BURNED"
+ ],
+ "paras": "all",
+ "end_card": [
+  "Follow for daily HBCU history",
+  "THE YARD",
+  "Which HBCU is next?"
+ ],
+ "display": [
+  [
+   "H. B. C. U.",
+   "HBCU"
+  ],
+  [
+   "In nineteen ten,",
+   "In 1910,"
+  ],
+  [
+   "In nineteen fifteen,",
+   "In 1915,"
+  ],
+  [
+   "In nineteen twenty-three,",
+   "In 1923,"
+  ],
+  [
+   "in nineteen twenty-five,",
+   "in 1925,"
+  ],
+  [
+   "nineteen forty-seven,",
+   "1947,"
+  ]
+ ],
+ "cover": "cover_short.png"
+}
