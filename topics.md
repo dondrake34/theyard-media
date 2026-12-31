@@ -161,7 +161,8 @@ Sat long: Cheyney University (first HBCU) — real founder arc.
 
 - [ ] Carver before Congress: the January 1921 Ways and Means peanut testimony (verify how his time was extended)
 - [ ] Thomas Monroe Campbell and the Jesup Wagon: Tuskegee's movable school (verify his "first" as an extension agent; Encyclopedia of Alabama, NPS)
-- [ ] Lewis Adams: the formerly enslaved tradesman who helped bring Tuskegee to life (verify trades; Wikipedia, NPS tuin)
+- [x] (ep44) Lewis Adams: the formerly enslaved tradesman who helped bring Tuskegee to life (verify trades; Wikipedia, NPS tuin)
+- [ ] George W. Campbell: the former slaveholder who helped found Tuskegee with Lewis Adams (verify)
 - [ ] Robert R. Taylor: first accredited Black architect (MIT), designed Tuskegee buildings students built (verify; NPS "One Brick at a Time")
 - [ ] Olivia Davidson: Tuskegee co-founder/fundraiser (verify; NPS, Encyclopedia of Alabama)
 
