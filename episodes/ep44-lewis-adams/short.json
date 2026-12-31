@@ -1,0 +1,39 @@
+{
+ "header": [
+  "NAME YOUR PRICE",
+  "HE SAID: A SCHOOL"
+ ],
+ "paras": "all",
+ "end_card": [
+  "Follow for daily HBCU history",
+  "THE YARD",
+  "What would you ask for?"
+ ],
+ "display": [["W. F. Foster,","W. F. Foster,"],
+  [
+   "H. B. C. U.",
+   "HBCU"
+  ],
+  [
+   "in eighteen forty-two.",
+   "in 1842."
+  ],
+  [
+   "Around eighteen eighty,",
+   "Around 1880,"
+  ],
+  [
+   "in eighteen eighty-one,",
+   "in 1881,"
+  ],
+  [
+   "In eighteen ninety,",
+   "In 1890,"
+  ],
+  [
+   "two thousand dollars a year",
+   "$2,000 a year"
+  ]
+ ],
+ "cover": "cover_short.png"
+}
